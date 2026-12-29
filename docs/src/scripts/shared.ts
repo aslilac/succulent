@@ -499,8 +499,8 @@ export const symbols: SuccSymbol[] = [
 	{
 		name: "$Record",
 		kind: "schema",
-		sig: "$Record($K, $V)",
-		blurb: "Record<K, V>",
+		sig: "$Record($K, $V, options?)",
+		blurb: "A record with required or optional keys",
 		group: "Objects & collections",
 	},
 	{
